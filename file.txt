@@ -8,6 +8,13 @@ feature branch ayesha
 qwertyui
 >>>>>>> main
 
+<<<<<<< HEAD
 feature1
 feature2
 feature3
+=======
+
+bigfix1
+bugfix2
+bugfix3
+>>>>>>> main
