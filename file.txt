@@ -7,3 +7,8 @@ feature branch created from main
 feature branch ayesha
 qwertyui
 >>>>>>> main
+
+
+bigfix1
+bugfix2
+bugfix3
