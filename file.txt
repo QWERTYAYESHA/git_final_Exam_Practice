@@ -1,5 +1,9 @@
 main branch ayesha
+<<<<<<< HEAD
+feature branch created from main
+=======
 
 
 feature branch ayesha
 qwertyui
+>>>>>>> main
